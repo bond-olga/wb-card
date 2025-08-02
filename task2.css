@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.wb-card{
+    width: 350px;
+    margin: 40px auto;
+}
+
+.wb-card__image{
+    width: 100%;
+    height: 400px;
+    background: lightgrey;
+    border-radius: 20px;
+    position: relative;
+    /* Переполнение - отключение отображения элементов, которые выходят за пределы заданного размера*/
+    overflow: hidden;
+}
+
+.wb-card__btn{
+    background: none;
+    border: none;
+
+}
+
+.wb-card__btn_search{
+    position: absolute;
+    left: 10px;
+    top: 10px;
+}
+
+.wb-card__btn_favorite{
+    position: absolute;
+    right: 10px;
+    top: 10px;
+}
+
+.wb-card__additional{
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+}
+
+.wb-card__text{
+    width: max-content;
+    background: white;
+    line-height: 22px;
+    padding-left: 20px;
+    padding-right: 10px;
+    border-radius: 0px 50px 50px 0px;
+    text-transform: uppercase;
+}
+
+.wb-card__text_discount{
+    background: #FEE9EE;
+    color: #E2375B;
+}
+
+.wb-card__text_good-price{
+    background: #F2E6FE;
+    color: #983DF4;
+}
+
+.wb-card__text_sale{
+    background: #FD0041;
+    color:  #FFFFFF;
+}
+
+.wb-card__body{
+    padding: 20px;
+}
+
+.wb-card__price{
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.wb-card__price_old{
+    font-size: 16px;
+    text-decoration: line-through;
+    color: grey;
+}
+
+.wb-card__title{
+    color: gray;
+    margin: 10px 0px;
+}
+
+.wb-card__star_unactive{
+    filter: grayscale(1) contrast(0) brightness(1.5);
+}
+
+.wb-card__marks{
+    display: flex;
+    align-items: center;
+    color: grey;
+}
+
+.wb-card__total{
+    margin-left: 10px;
+}
+
+.wb-card__btn_buy{
+    color: white;
+    background: #983DF4;
+    padding: 10px;
+    width: 100%;
+    font-size: 20px;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+.wb-card__btn_buy:hover{
+    opacity: 0.9;
+}
